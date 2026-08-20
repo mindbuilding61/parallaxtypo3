@@ -4,7 +4,7 @@
 <f:section name="Header"></f:section>
 
 <f:section name="Main">
-    <div class="parallaxtypo3{f:if(condition: data.header_position, then: ' parallaxtypo3--{data.header_position}')}">
+    <div class="parallaxtypo3 parallaxtypo3--{f:if(condition: data.header_position, then: data.header_position, else: 'left')}">
         <div class="parallaxtypo3__media" aria-hidden="true">
             <f:if condition="{files.0}">
                 <f:image
