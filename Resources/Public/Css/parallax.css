@@ -23,7 +23,21 @@ body:has(.parallaxtypo3) {
     display: flex;
     align-items: center;
     justify-content: center;
+    padding: 0 8vw;
+    box-sizing: border-box;
     background: #0d2a57;
+}
+
+.parallaxtypo3--left {
+    justify-content: flex-start;
+}
+
+.parallaxtypo3--right {
+    justify-content: flex-end;
+}
+
+.parallaxtypo3--center {
+    justify-content: center;
 }
 
 .parallaxtypo3__media {
@@ -59,13 +73,24 @@ body:has(.parallaxtypo3) {
     text-shadow: 0 2px 18px rgba(0, 0, 0, 0.4);
 }
 
-.parallaxtypo3__content header h1,
-.parallaxtypo3__content header h2,
-.parallaxtypo3__content header h3 {
+.parallaxtypo3--left .parallaxtypo3__content {
+    text-align: left;
+}
+
+.parallaxtypo3--right .parallaxtypo3__content {
+    text-align: right;
+}
+
+.parallaxtypo3--center .parallaxtypo3__content {
+    text-align: center;
+}
+
+.parallaxtypo3__content header :is(h1, h2, h3, h4, h5, h6) {
     color: #fff;
     font-size: clamp(2.4rem, 6vw, 4.4rem);
     line-height: 1.1;
     margin: 0 0 0.8rem;
+    text-align: inherit;
 }
 
 .parallaxtypo3__text,
@@ -73,6 +98,22 @@ body:has(.parallaxtypo3) {
     color: #fff;
     font-size: 1.2rem;
     margin: 0;
+}
+
+.parallaxtypo3__text .text-start {
+    text-align: left !important;
+}
+
+.parallaxtypo3__text .text-center {
+    text-align: center !important;
+}
+
+.parallaxtypo3__text .text-end {
+    text-align: right !important;
+}
+
+.parallaxtypo3__text .text-justify {
+    text-align: justify !important;
 }
 
 @media (prefers-reduced-motion: reduce) {
