@@ -1,0 +1,30 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+<f:layout name="Default" />
+
+<f:section name="Header"></f:section>
+
+<f:section name="Main">
+    <div class="parallaxtypo3">
+        <div class="parallaxtypo3__media" aria-hidden="true">
+            <f:if condition="{files.0}">
+                <f:image
+                    image="{files.0}"
+                    class="parallaxtypo3__img"
+                    maxWidth="{settings.maxWidth}"
+                    maxHeight="{settings.maxHeight}"
+                    loading="eager"
+                    alt=""
+                />
+            </f:if>
+        </div>
+        <div class="parallaxtypo3__content">
+            <f:render partial="Header/All" arguments="{_all}" />
+            <f:if condition="{data.bodytext}">
+                <div class="parallaxtypo3__text">
+                    <f:format.html>{data.bodytext}</f:format.html>
+                </div>
+            </f:if>
+        </div>
+    </div>
+</f:section>
+</html>

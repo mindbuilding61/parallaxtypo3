@@ -1,0 +1,27 @@
+tt_content.parallaxtypo3 =< lib.contentElement
+tt_content.parallaxtypo3 {
+    templateName = Hero
+    templateRootPaths {
+        100 = EXT:parallaxtypo3/Resources/Private/Templates/
+    }
+    settings {
+        maxWidth = {$plugin.tx_parallaxtypo3.settings.maxWidth}
+        maxHeight = {$plugin.tx_parallaxtypo3.settings.maxHeight}
+    }
+    dataProcessing {
+        10 = files
+        10 {
+            references.fieldName = assets
+            as = files
+        }
+    }
+}
+
+page {
+    includeCSS {
+        parallaxtypo3 = EXT:parallaxtypo3/Resources/Public/Css/parallax.css
+    }
+    includeJSFooter {
+        parallaxtypo3 = EXT:parallaxtypo3/Resources/Public/JavaScript/parallax.js
+    }
+}

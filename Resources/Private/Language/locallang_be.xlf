@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" datatype="plaintext" original="EXT:parallaxtypo3/Resources/Private/Language/locallang_be.xlf">
+        <body>
+            <trans-unit id="ctype">
+                <source>Parallax</source>
+            </trans-unit>
+            <trans-unit id="ctype.description">
+                <source>Full-viewport image that shifts slower than the page while scrolling. Use a large, tall photo.</source>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

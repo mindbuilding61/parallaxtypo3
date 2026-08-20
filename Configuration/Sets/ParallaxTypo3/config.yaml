@@ -1,0 +1,5 @@
+name: mindbuilding/parallaxtypo3
+label: Parallax
+labels: EXT:parallaxtypo3/Resources/Private/Language/locallang_be.xlf
+dependencies:
+  - typo3/fluid-styled-content

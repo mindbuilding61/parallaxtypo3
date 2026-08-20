@@ -1,0 +1,13 @@
+mod.wizards.newContentElement.wizardItems.common {
+    elements {
+        parallaxtypo3 {
+            iconIdentifier = parallaxtypo3
+            title = LLL:EXT:parallaxtypo3/Resources/Private/Language/locallang_be.xlf:ctype
+            description = LLL:EXT:parallaxtypo3/Resources/Private/Language/locallang_be.xlf:ctype.description
+            tt_content_defValues {
+                CType = parallaxtypo3
+            }
+        }
+    }
+    show := addToList(parallaxtypo3)
+}

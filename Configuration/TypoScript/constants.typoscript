@@ -1,0 +1,6 @@
+plugin.tx_parallaxtypo3 {
+    settings {
+        maxWidth = 2560
+        maxHeight = 2000
+    }
+}
